@@ -1,0 +1,17 @@
+spring:
+    main:
+        banner-mode: off
+    application:
+        name: demo-server
+
+# Available levels: TRACE, DEBUG, INFO, WARN, ERROR, FATAL, OFF
+logging:
+    level:
+        ru.ulstu.is.server.*: DEBUG
+
+springdoc:
+    open-api:
+        info:
+            title: Demo Server API
+            description: Demo Server API Description
+            version: 1.0.0
